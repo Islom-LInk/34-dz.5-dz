@@ -1,0 +1,120 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Blog - Tunis Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
+
+    <!-- Template CSS Files -->
+    <link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet">
+    <link href="{% static 'css/component.css' %}" rel="stylesheet">
+    <link href="{% static 'css/circle.css' %}" rel="stylesheet">
+    <link href="{% static 'css/font-awesome.min.css' %}" rel="stylesheet">
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+
+    <!-- CSS Skin -->
+    <link href="{% static 'css/skins/yellow.css' %}" rel="stylesheet">
+
+    <!-- Alternate Skins -->
+    <link rel="alternate stylesheet" title="blue" href="{% static 'css/skins/blue.css' %}">
+    <link rel="alternate stylesheet" title="green" href="{% static 'css/skins/green.css' %}">
+    <link rel="alternate stylesheet" title="yellow" href="{% static 'css/skins/yellow.css' %}">
+    <link rel="alternate stylesheet" title="blueviolet" href="{% static 'css/skins/blueviolet.css' %}">
+    <link rel="alternate stylesheet" title="goldenrod" href="{% static 'css/skins/goldenrod.css' %}">
+    <link rel="alternate stylesheet" title="magenta" href="{% static 'css/skins/magenta.css' %}">
+    <link rel="alternate stylesheet" title="orange" href="{% static 'css/skins/orange.css' %}">
+    <link rel="alternate stylesheet" title="purple" href="{% static 'css/skins/purple.css' %}">
+    <link rel="alternate stylesheet" title="red" href="{% static 'css/skins/red.css' %}">
+    <link rel="alternate stylesheet" title="yellowgreen" href="{% static 'css/skins/yellowgreen.css' %}">
+
+    <link rel="stylesheet" href="{% static 'css/styleswitcher.css' %}">
+  </head>
+
+  <body class="blog-post">
+
+    <!-- Style Switcher -->
+    <div id="switcher">
+      <div class="content-switcher">
+        <h4>COLOR SWITCHER</h4>
+        <ul>
+          <li>
+            <a href="#" onclick="setActiveStyleSheet('purple');" class="color">
+              <img src="{% static 'img/styleswitcher/purple.png' %}" alt="purple">
+            </a>
+          </li>
+          <li>
+            <a href="#" onclick="setActiveStyleSheet('red');" class="color">
+              <img src="{% static 'img/styleswitcher/red.png' %}" alt="red">
+            </a>
+          </li>
+          <li>
+            <a href="#" onclick="setActiveStyleSheet('blueviolet');" class="color">
+              <img src="{% static 'img/styleswitcher/blueviolet.png' %}" alt="blueviolet">
+            </a>
+          </li>
+          <li>
+            <a href="#" onclick="setActiveStyleSheet('blue');" class="color">
+              <img src="{% static 'img/styleswitcher/blue.png' %}" alt="blue">
+            </a>
+          </li>
+        </ul>
+        <div id="hideSwitcher">&times;</div>
+      </div>
+    </div>
+
+    <!-- Page Title -->
+    <div class="title-section text-left text-sm-center">
+      <h2>my <span>blog</span></h2>
+      <span class="title-bg">posts</span>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <div class="container">
+        <div class="row">
+          <article class="col-12">
+
+            <!-- Meta -->
+            <div class="meta open-sans-font">
+              <span><i class="fa fa-user"></i> steve</span>
+              <span class="date"><i class="fa fa-calendar"></i> 9 January 2017</span>
+              <span><i class="fa fa-tags"></i> wordpress, business, economy, design</span>
+            </div>
+
+            <!-- Article -->
+            <h1 class="text-uppercase text-capitalize">
+              Everything You Need to Know About Web Accessibility
+            </h1>
+
+            <img src="{% static 'img/blog/blog-post-1.jpg' %}" 
+                 class="img-fluid" 
+                 alt="Blog image">
+
+<div class="blog-excerpt open-sans-font pb-5">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit...
+              </p>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit...
+              </p>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit...
+              </p>
+            </div>
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- JS Files -->
+    <script src="{% static 'js/jquery-3.7.1.min.js' %}"></script>
+    <script src="{% static 'js/custom.js' %}"></script>
+
+  </body>
+</html>
