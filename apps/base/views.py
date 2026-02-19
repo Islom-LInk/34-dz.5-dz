@@ -4,4 +4,4 @@ from apps.base.models import MyBaseInfo
 
 def dark_view(request):
     info = MyBaseInfo.objects.first() 
-    return render(request, 'dark.html', {'info': info})
+    return render(request, 'dark.html',locals())
